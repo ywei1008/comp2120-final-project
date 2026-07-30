@@ -1,0 +1,15 @@
+title01|author01|genre01|isbn01|true|null
+title02|author02|genre02|isbn02|false|2025-08-08
+title03|author03|genre03|isbn03|false|2026-08-09
+title04|author04|genre04|isbn04|true|null
+title05|author05|genre05|isbn05|true|null
+title06|author06|genre06|isbn06|true|null
+title07|author07|genre07|isbn07|true|null
+title08|author08|genre08|isbn08|true|null
+title09|author09|genre09|isbn09|true|null
+title10|author10|genre10|isbn10|true|null
+title11|author01|genre11|isbn11|true|null
+title12|author12|genre01|isbn12|true|null
+title01|author13|genre13|isbn13|false|2026-08-09
+title14|author01|genre01|isbn14|true|null
+title18|author18|genre18|isbn18|true|null
