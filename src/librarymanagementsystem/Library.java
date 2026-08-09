@@ -118,7 +118,7 @@ public class Library {
 	public boolean isbnExists(String isbn) {
 		for (Book book : books) {
 			if (book.getISBN().equals(isbn)) {
-				return true;
+				return true; 
 			}
 		}
 
@@ -159,7 +159,7 @@ public class Library {
 		throw new BookNotFoundException("This book is not found in our Library."); // if book wasn't found
 	}
 	
-	// method used to search for list of books that match either: title, author, or genre
+ // method used to search for list of books that match either: title, author, or genre
 	//  returns the list of books that match those properties
 	public List<Book> searchBook(int choice, String property) throws BookNotFoundException {
 		List<Book> matches = new LinkedList<>();	// list of books that match title/id/author/isbn
@@ -440,7 +440,6 @@ public class Library {
 			}
 
 			//System.out.println("Overdue books report saved to " + fileName); // for testing
-		
 		
 		} catch (IOException e){
 			//if the file cannot be written, give an error

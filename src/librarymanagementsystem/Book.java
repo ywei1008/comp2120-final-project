@@ -61,7 +61,8 @@ public class Book {
 	public void markAsBorrowed() {
         	this.isAvail = false;
         	this.dueDate = LocalDate.now().plusDays(14);	// sets due date to 2 weeks from now
-        }
+    }
+	
 	//Method to return a borrowed book
     public void markAsReturned() {
         	this.isAvail = true;

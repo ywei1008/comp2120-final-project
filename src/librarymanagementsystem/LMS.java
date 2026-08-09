@@ -66,7 +66,7 @@ public class LMS {
                             System.out.println("1. Librarian");
                             System.out.println("2. Member");
                             usrType = scanner.nextInt();
-                            scanner.nextLine();
+                            scanner.nextLine(); 
 
                             if (usrType == 1) {
                                 Librarian libUsr = new Librarian(id, name);

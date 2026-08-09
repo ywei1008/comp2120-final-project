@@ -1,5 +1,5 @@
-u1001|Yuling|Librarian|isbn03
-u1002|Sofia|Librarian|
-u1003|Zahraa|Librarian|
+u1001|Lib 1|Librarian|isbn03
+u1002|Lib 2|Librarian|
+u1003|Lib 3|Librarian|
 u1004|User 4|Member|isbn13
 u1005|User 5|Member|isbn02
