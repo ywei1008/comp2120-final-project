@@ -54,4 +54,4 @@ A Java command-line Library Management System that allows users to manage books,
 
 ## Author
 
-Your Name Here
+Yuling Wei
