@@ -51,7 +51,3 @@ A Java command-line Library Management System that allows users to manage books,
 - Members can borrow and return books.
 - Data is saved to text files so that the system can reload previous records when restarted.
 - A background daemon thread is used to generate overdue book reports automatically.
-
-## Author
-
-Yuling Wei
